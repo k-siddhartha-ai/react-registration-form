@@ -28,7 +28,7 @@ I'm currently exploring opportunities to contribute to real-world projects, coll
 
 | Category | Technologies |
 |---|---|
-| Programming Languages | Python, C, JavaScript |
+| Programming Languages | Python, C, Java, JavaScript , DSA With Java |
 | Frontend Development | HTML5, CSS3, React.js, Bootstrap |
 | Database | MySQL, SQL, DBMS |
 | AI & Machine Learning | NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch |
