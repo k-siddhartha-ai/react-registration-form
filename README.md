@@ -1,215 +1,207 @@
-# 🚀 React Course Cards | Interactive Programming Courses UI
+# 👋 Hi, I'm Karne Siddhartha
 
-A clean, responsive React.js application that showcases programming courses through visually appealing course cards. Each card displays a course image, title, description, and price.
+### Aspiring Software Developer | Python Developer | React.js | AI & Machine Learning
 
-Built to practice component-based development, reusable React components, props, conditional rendering, and modern frontend development.
+<img src="https://github.com/k-siddhartha-ai.png" width="150" alt="Karne Siddhartha - Software Developer" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-Frontend-blue?logo=react" alt="React"/>
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/CSS3-Styling-blue?logo=css3" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Deployment-Cloudflare%20Pages-orange?logo=cloudflare" alt="Cloudflare Pages"/>
-</p>
+Welcome to my GitHub! I'm an engineering student passionate about building practical software applications, exploring Artificial Intelligence and Machine Learning, and developing modern web applications.
+
+I enjoy transforming ideas into working projects, solving programming problems, learning new technologies and continuously improving my development skills.
+
+I'm currently exploring opportunities to contribute to real-world projects, collaborate with developers and grow as a software engineer.
 
 ---
 
-## 🌐 Live Demo
+## 🚀 About Me
 
-**Explore the deployed application:**
-
-👉 [React Course Cards – Live Website](https://react-course-cards.pages.dev)
-
-**GitHub Repository:**
-
-👉 [View Source Code on GitHub](https://github.com/k-siddhartha-ai/react-course-cards)
+- 🎓 Engineering student interested in Software Development and emerging technologies.
+- 💻 Interested in Full-Stack Development, Python Programming and Artificial Intelligence.
+- 🤖 Exploring Machine Learning, Deep Learning and Natural Language Processing.
+- 🌐 Building interactive web applications using React.js and JavaScript.
+- 📚 Continuously learning Data Structures, Algorithms and Database Management.
+- 🎯 Open to Software Development, Python Development, Frontend Development and AI/ML internship opportunities.
+- 🌍 Interested in collaborating with developers and contributing to meaningful projects.
 
 ---
 
-## 📌 Project Overview
+## 🛠️ Technical Skills
 
-React Course Cards is a frontend application designed to present programming courses in an organized card-based layout.
-
-The application uses reusable React components to display course information dynamically through props, making the interface easier to maintain and extend.
-
-**The goal:** Build a simple, structured, and user-friendly course listing interface while strengthening practical React development skills.
-
-## ✨ Key Features
-
-- 📚 **Course Listing:** Displays 8 programming courses in an organized layout.
-- 🖼️ **Course Images:** Each course has its own image.
-- 💰 **Course Pricing:** Displays course prices.
-- ♻️ **Reusable Components:** Uses a reusable `Course` component.
-- ⚛️ **Props-Based Rendering:** Passes course information from the parent component to child components.
-- 🔄 **Conditional Rendering:** Controls course card visibility using props.
-- 🎨 **Clean UI:** Simple and visually organized card design.
-- 📱 **Responsive Layout:** Uses CSS Flexbox and wrapping to adapt to available screen widths.
-- ✨ **Hover Effects:** Includes transitions, shadows, and interactive card animations.
-- ☁️ **Cloud Deployment:** Deployed using Cloudflare Pages with GitHub integration.
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
+| Category | Technologies |
 |---|---|
-| React.js | Component-based user interface |
-| JavaScript (ES6+) | Application logic |
-| HTML5 | Application structure |
-| CSS3 | Styling and layout |
-| Vite | Development server and build tool |
-| Git & GitHub | Version control and project hosting |
-| Cloudflare Pages | Application deployment and hosting |
+| Programming Languages | Python, C, JavaScript |
+| Frontend Development | HTML5, CSS3, React.js, Bootstrap |
+| Database | MySQL, SQL, DBMS |
+| AI & Machine Learning | NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch |
+| Tools & Platforms | Git, GitHub, VS Code, Google Colab |
+| Core Concepts | Data Structures, OOP, Machine Learning, React Hooks |
 
-## 📸 Application Preview
+---
 
-<!-- Upload your project screenshot to GitHub and replace the placeholder below. -->
+# 🌟 Featured Project
 
-<!-- <p align="center">
-  <img src="YOUR_SCREENSHOT_URL" alt="React Course Cards UI" width="900"/>
-</p> -->
+## React Registration Form & Multi-Page Application
 
-## 📂 Project Structure
+A React.js application developed to practise component-based architecture, state management, form validation and client-side navigation.
+
+### ✨ Features
+
+- 🏠 Home Page using React functional components.
+- 📝 Registration Form with email and password inputs.
+- 🔐 Password and Confirm Password comparison.
+- ✅ Real-time password matching feedback.
+- ☑️ Terms & Conditions checkbox.
+- 🔢 Counter application with Increment, Decrement and Reset.
+- 🔀 Multi-page navigation using React Router DOM.
+- 🚫 Custom 404 Not Found page.
+- 🎨 User interface styled with Bootstrap 5 and CSS.
+
+### 💻 Technologies Used
+
+React.js | JavaScript | HTML5 | CSS3 | Bootstrap 5 | React Router DOM | Vite
+
+### 📂 Project Structure
 
 ```text
-react-course-cards/
-│
-├── public/
+react-registration-form/
 │
 ├── src/
-│   ├── assets/
-│   │   ├── html.webp
-│   │   ├── java.webp
-│   │   ├── python.webp
-│   │   ├── c.webp
-│   │   ├── mysql.webp
-│   │   ├── dsa with c.webp
-│   │   ├── dsa with java.webp
-│   │   └── mongo.webp
-│   │
-│   ├── App.jsx
-│   ├── Course.jsx
+│   ├── Home.jsx
+│   ├── Form.jsx
+│   ├── counter.jsx
+│   ├── found404.jsx
+│   ├── main.jsx
 │   ├── index.css
-│   └── main.jsx
+│   └── form.css
 │
 ├── index.html
 ├── package.json
 ├── package-lock.json
-├── vite.config.js
+├── .gitignore
 └── README.md
 ```
 
-## ⚙️ Getting Started
+### 🔗 Project Links
 
-Follow these steps to run the project locally.
+- **GitHub Repository:** https://github.com/k-siddhartha-ai/react-registration-form
+- **Live Demo:** Add your Vercel deployment URL after deployment.
 
-### 1. Clone the Repository
+### 🖥️ Application Routes
+
+| Route | Description |
+|---|---|
+| `/` | Home Page |
+| `/form` | Registration Form |
+| `/counter` | Counter Application |
+| Unknown routes | Custom 404 Page |
+
+### ⚙️ Run This Project Locally
+
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/k-siddhartha-ai/react-course-cards.git
+git clone https://github.com/k-siddhartha-ai/react-registration-form.git
 ```
 
-### 2. Navigate to the Project Directory
+**2. Navigate into the project directory**
 
 ```bash
-cd react-course-cards
+cd react-registration-form
 ```
 
-### 3. Install Dependencies
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-### 4. Start the Development Server
+**4. Start the development server**
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in Your Browser
+**5. Open the local URL displayed in your terminal.**
 
-Open the local development URL displayed in your terminal (usually `http://localhost:5173`).
-
-## 🏗️ Production Build
-
-To create an optimized production build:
+**6. Create a production build**
 
 ```bash
 npm run build
 ```
 
-The generated production files will be available in the `dist/` directory.
+### 📚 Key Learning Outcomes
 
-To preview the production build locally:
+Through this project, I practised:
 
-```bash
-npm run preview
-```
-
-## ☁️ Deployment
-
-This project is deployed using **Cloudflare Pages** through GitHub integration.
-
-Deployment workflow:
-
-1. Push the project source code to GitHub.
-2. Connect the GitHub repository to Cloudflare Pages.
-3. Configure the React (Vite) framework preset.
-4. Set the build command to `npm run build`.
-5. Set the build output directory to `dist`.
-6. Deploy the application.
-
-Cloudflare Pages can automatically trigger new deployments when changes are pushed to the connected production branch.
-
-**Live URL:** https://react-course-cards.pages.dev
-
-## 🧠 Concepts Practiced
-
-Through this project, I practiced:
-
-- React functional components
-- Component reusability
-- Props and data passing
-- Conditional rendering
-- Importing and managing local image assets
-- CSS Flexbox and card layouts
-- CSS hover effects and transitions
-- Project organization with Vite
-- Git and GitHub version control
-- Production builds using Vite
-- Frontend application deployment
-
-## 🎯 Future Improvements
-
-- Add course category filtering.
-- Implement course search functionality.
-- Add course details pages.
-- Introduce dynamic course data from an API.
-- Improve accessibility and user experience.
-- Enhance mobile responsiveness.
-- Add interactive course enrollment functionality.
-
-## 👨‍💻 About the Developer
-
-**Karne Siddhartha**
-
-B.Tech Student | Aspiring Software Developer
-
-I enjoy building practical applications and exploring technologies in software development, Python, JavaScript, and machine learning.
-
-### Connect With Me
-
-- 💻 **GitHub:** [k-siddhartha-ai](https://github.com/k-siddhartha-ai)
-- 🌐 **Portfolio:** [Visit My Portfolio](https://k-siddhartha-ai.github.io/portfolio/)
-- 💼 **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/karne-siddhartha-163bb1369/)
-- 🤗 **Hugging Face:** [Explore My AI Projects](https://huggingface.co/Siddhartha001)
-- ▶️ **YouTube:** [Code With Siddhartha](https://www.youtube.com/@CodeWithSiddhartha)
+- React Functional Components
+- React Hooks: useState and useEffect
+- Controlled Components
+- Event Handling
+- Conditional Rendering
+- Form Validation
+- Password Comparison
+- React Router DOM
+- Client-Side Navigation
+- Bootstrap Styling
 
 ---
 
-<p align="center">
-  ⭐ If you find this project useful, consider giving it a star!
-</p>
+## 📈 My Development Journey
 
-<p align="center">
-  <b>Built with React.js, JavaScript, and a passion for learning.</b>
-</p>
+I believe consistent learning and practical implementation are essential for becoming a good software developer.
+
+I regularly work on programming projects, explore new technologies, practise problem-solving and share my learning journey through technical content.
+
+My interests include:
+
+- Software Engineering
+- Web Application Development
+- Artificial Intelligence
+- Machine Learning
+- Python Development
+- Database Management Systems
+- Open-Source Development
+
+---
+
+## 🌐 Connect With Me
+
+I'm always interested in connecting with developers, recruiters, technology enthusiasts and professionals.
+
+| Platform | Profile |
+|---|---|
+| 💼 LinkedIn | [Connect with me](https://www.linkedin.com/in/karne-siddhartha-163bb1369/) |
+| 💻 GitHub | [Explore my repositories](https://github.com/k-siddhartha-ai) |
+| 🌍 Portfolio | [Visit my Portfolio](https://k-siddhartha-ai.github.io/portfolio/) |
+| 🤗 Hugging Face | [Explore my AI/ML projects](https://huggingface.co/Siddhartha001) |
+| ▶️ YouTube | [Code With Siddhartha](https://www.youtube.com/@CodeWithSiddhartha) |
+| ✍️ Medium | [Read my technical articles](https://medium.com/@karnesiddhartha04) |
+
+---
+
+## 🎯 Career Interests
+
+I'm actively interested in opportunities involving:
+
+- Software Development
+- Frontend Development
+- React.js Development
+- Python Development
+- AI & Machine Learning
+
+I'm open to internships, entry-level opportunities, collaborative projects and opportunities to learn from experienced engineering teams.
+
+---
+
+## 💡 My Goal
+
+To become a skilled software engineer by continuously learning, building impactful applications, contributing to real-world projects and solving meaningful problems through technology.
+
+**Learn. Build. Improve. Repeat.** 🚀
+
+---
+
+⭐ If you find my projects useful, consider giving my repositories a star!
+
+Thank you for visiting my GitHub profile!
+
+**— Karne Siddhartha**
